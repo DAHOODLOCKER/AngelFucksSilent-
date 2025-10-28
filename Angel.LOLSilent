@@ -1,0 +1,26 @@
+local Settings = {
+    Accuracy = 100,
+    BodyPart = "HumanoidRootPart",
+    Prediction = {
+        Enabled = true,
+        Method = "Manual",
+        Value = 0.14366,
+    },
+    Ignore = {
+        Enabled = true,
+        Dead = true,
+        Knocked = true,
+        Grabbed = true,
+        Friends = false,
+    },
+    FOVCircle = {
+        Visible = true,
+        Transparency = 1,
+        Filled = false,
+        Radius = 120,
+    },
+}
+
+getgenv().SilentAim = Settings
+
+loadstring(game:HttpGet("https://pastefy.app/XilqHn4v/raw"))()
